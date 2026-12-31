@@ -1,0 +1,8 @@
+{
+  "version": "3.2.0",
+  "file": "releases/AI-Usage-desktop-3.2.0.asar",
+  "size": 146786,
+  "sha256": "85733c4cb776516db38036201eed49ca79d859b7da9a1a36e23a07b9999c033b",
+  "sig": "ndhtYUar5yW849DMBewu70xZBMxGn9cSIPiYGSFQisfrFhICFjXqmlKwyXSzAbDHhBPte6F3UNa+x/9z0gGuL7F7NZfOoj10/qNOvdRlOJE0KdvRqmZoHySbKEYbmEuCGHxDJGlrizofQgBKysmKgQ9n/3IXdLSYhv25nwk+zWARR7qbQntwaiSSCeWyS/yDPnmUyEufimGL7FMtz7NPi8X1esPbL8GfLUnT6NsgzeYYCQ6eMD7HFORNzsbutwb97qGSzF8mVuyq6VpUPZwXILwNXY2KOfd9fol2RBtiVInhJ9+I3Sl4rvfniOzn9siYg3rR4lSVEZA8WaMHffqXk+bMrBL9vonJK1es+XR3LBPCna7Xk7//E1Lfs1UMQuw+jJLRrcIM/N5UZsq7rrl1I8IWNjyAoGwRWd6EW8Gn+X0xcWYBXGhsRO/iz4mnoIlX1l4bPBe/CHh/x7N4whthGyosf9Ar6WAZ7VgderlPcJrHmv7G3P6JBkVB4AHhrUgdZBsiVbDucPZvHay2Rxlc/YenXGpwUwIfW2GXFR0Uorqjo68m1Qu4dH2ai1PxHBmIje7gF1dn09JW8anuZ9tUQ3Krj0kJ7nbr1jog8uqr0/7upjdrs1KxL0WTOtdVcKIYp8m3N07agCvQ8XK3zROr/UhKyTN594r+RrXrcK885Qg=",
+  "notes": "Shows exactly what your phone reads: on the phone turn on Settings → Show on a computer, then type its code here under Accounts"
+}
