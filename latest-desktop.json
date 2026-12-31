@@ -1,8 +1,8 @@
 {
-  "version": "3.2.0",
-  "file": "releases/AI-Usage-desktop-3.2.0.asar",
-  "size": 146786,
-  "sha256": "85733c4cb776516db38036201eed49ca79d859b7da9a1a36e23a07b9999c033b",
-  "sig": "ndhtYUar5yW849DMBewu70xZBMxGn9cSIPiYGSFQisfrFhICFjXqmlKwyXSzAbDHhBPte6F3UNa+x/9z0gGuL7F7NZfOoj10/qNOvdRlOJE0KdvRqmZoHySbKEYbmEuCGHxDJGlrizofQgBKysmKgQ9n/3IXdLSYhv25nwk+zWARR7qbQntwaiSSCeWyS/yDPnmUyEufimGL7FMtz7NPi8X1esPbL8GfLUnT6NsgzeYYCQ6eMD7HFORNzsbutwb97qGSzF8mVuyq6VpUPZwXILwNXY2KOfd9fol2RBtiVInhJ9+I3Sl4rvfniOzn9siYg3rR4lSVEZA8WaMHffqXk+bMrBL9vonJK1es+XR3LBPCna7Xk7//E1Lfs1UMQuw+jJLRrcIM/N5UZsq7rrl1I8IWNjyAoGwRWd6EW8Gn+X0xcWYBXGhsRO/iz4mnoIlX1l4bPBe/CHh/x7N4whthGyosf9Ar6WAZ7VgderlPcJrHmv7G3P6JBkVB4AHhrUgdZBsiVbDucPZvHay2Rxlc/YenXGpwUwIfW2GXFR0Uorqjo68m1Qu4dH2ai1PxHBmIje7gF1dn09JW8anuZ9tUQ3Krj0kJ7nbr1jog8uqr0/7upjdrs1KxL0WTOtdVcKIYp8m3N07agCvQ8XK3zROr/UhKyTN594r+RrXrcK885Qg=",
-  "notes": "Shows exactly what your phone reads: on the phone turn on Settings → Show on a computer, then type its code here under Accounts"
+  "version": "3.3.0",
+  "file": "releases/AI-Usage-desktop-3.3.0.asar",
+  "size": 149565,
+  "sha256": "8ab7c8136d797711200c604009fe325f9e8489185edc774f3281787b9c152961",
+  "sig": "JAAynRlgIrofwTg+ow3OsYkheXGtGi4IxI/gfk7Iefstc0MJ8xkCKkGn6hvCmzMswBx7nGZQeh9eRKtfW55pCIJh1BXV7TX+AT4JM+QzQBEKjb0Kl5FU2ZiK7OQNrP6kMJOby57zrvH5o41tEhYiFaNvHUjcwRJmTzr0DPNYUK/FBeEDVnwbBc0tpugDymuL7hNdwhQj4wrTVEHej8Qe2CPdYacWKPjqRHzFJOPA2SoQAWSH7xn3TifxKL+HRmnH8BGa93C4ypRQMtIPgQGgOtoX/ddMEZGIRQgaPirC0/TsVtBS5T3yZ5nTQuXe4XSgK8bhmvg7ndb12D9IGTydErQakM2pvU5aj2jqGu4nSTewCGTm39KrSoYjs1hhCe9IyyjfRLjS1wyf3n54ICMayV2LnqYvpxqXaHyzYZO3DlPnnF5BXkePltqe3CDPIHDoWNK1+Vs6lCOFkcpqhifQWY34qnC7ecmC++ojSQ/d6twrekdHqKj+f+eUUFVgqluDYf9eXDkqvYrzNOvW4gvCQd0/2VfjQ2KF411eZILrWYtsda0zXJDvhus5CcyM/UScIGV3nb5Sf9ytiPedZCAHPAULhQKykqursy/R2Fv8mU5VKUT+eWQ1TrXpecbryXhF/CxRYL5MZJ2rIMf4LeG0CqN/ahHUZQsZ/Q6bvP32Wug=",
+  "notes": "Reset dates read from page text are correct, update checks keep going without a GitHub sign-in, and a reading that finishes after sign-out is dropped."
 }

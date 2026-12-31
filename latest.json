@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "3.2",
-  "apkPath": "releases/AI-Usage-3.2.apk",
-  "notes": "Show on a computer: your PC and Mac can now show exactly what this phone reads (Settings)",
-  "sha256": "b77db9d992166c3c97cbff82ba08a35f023412d049efc052509ae10afc306d1a"
+  "versionCode": 10,
+  "versionName": "3.3",
+  "apkPath": "releases/AI-Usage-3.3.apk",
+  "notes": "Reset dates read from page text are correct, including a reset due later today.",
+  "sha256": "9fc5f703c137d9a6e626563735a9f9d0bb3fab4ced3a7be40a619945945715de"
 }
